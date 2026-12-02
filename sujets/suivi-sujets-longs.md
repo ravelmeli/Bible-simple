@@ -45,3 +45,11 @@ Règle donnée par l'utilisateur le 25/11/2026. Le compteur démarre avec la vid
 | 25/11/2026 | **L'Avent** (`montage/video-avent/`) | Avent 2026 : début le dimanche 29 novembre ; sujet saisonnier très recherché | FR, EN et IT : script, voix, montage et brouillon faits |
 
 D'après la consigne de l'utilisateur, cette vidéo est une exception : **la vidéo suivante reprend le cycle comme convenu** (n° 2 du cycle : un sujet du document, puis le n° 3 : un sujet d'actualité).
+
+### Deuxième exception d'actualité (demande de l'utilisateur du 02/12/2026)
+
+| Date | Sujet | Source de la tendance | État |
+|---|---|---|---|
+| 02/12/2026 | **Hanoukka : « Jésus était à Hanoukka : ce que la Bible dit vraiment »** (`montage/video-hanoukka/`) | Google Trends FR/US/IT du 02/12/2026 : aucune tendance biblique ; choix par le calendrier : Hanoukka 2026 du 4 au 12 décembre (Hebcal, My Jewish Learning, Public Holidays) | script FR à valider |
+
+Le compteur du cycle ne bouge pas : la prochaine vidéo reste le n° 2 du cycle 1 (sujet du document, choix par défaut Jérémie 29:11), puis le n° 3 = sujet d'actualité.
