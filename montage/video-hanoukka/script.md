@@ -88,4 +88,4 @@ Alors, à la question du début : Jésus était-il à Hanoukka ?
 Oui, selon Jean, il était dans le Temple pendant la fête de la Dédicace, par un jour d'hiver, sous le portique de Salomon.
 Et cette fête, que l'on dit juive et que l'on croit lointaine, fait partie du décor même de l'Évangile.
 Vendredi soir, quand une première flamme s'allumera dans une fenêtre, vous saurez ce qu'elle veut dire, et d'où elle vient.
-Si cette étude vous a éclairé, d'autres vous attendent chaque semaine sur la chaîne, un texte à la fois, avec la même honnêteté. Vous êtes le bienvenu pour la suite.
+Si cette étude vous a éclairé, d'autres vous attendent. Chaque semaine pour la suite.
