@@ -36,7 +36,7 @@ Le document annonce « 90 idées » mais **ne contient que 74 sujets numérotés
 
 ## Stock restant
 
-**69 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16). Alerte à 10 ou moins.
+**68 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20). Alerte à 10 ou moins.
 
 ## Cycle des shorts : 2 sujets du document, puis 1 sujet d'actualité
 
@@ -47,5 +47,6 @@ Règle donnée par l'utilisateur le 27/11/2026, indépendante du cycle des vidé
 | 1 | 1 | Document | n° 46 : « Cela aussi passera » n'est pas dans la Bible | brouillons 1080p envoyés le 27/11/2026 |
 | 1 | 2 | Document | n° 16 : « Christ » n'est pas le nom de famille de Jésus | brouillons 1080p envoyés le 27/11/2026 |
 | 1 | 3 | **Actualité** (Google Trends, 27/11/2026) | Black Friday : « L'argent est la racine de tous les maux » (1 Timothée 6.10) | brouillons 1080p envoyés le 27/11/2026 |
-| 2 | 4-5 | Document | à choisir (cycle 1 terminé) | à faire |
+| 2 | 4 | Document | n° 20 : Hénoc et Élie, « ces 2 hommes n'ont pas de tombe dans la Bible » | scripts FR/EN/IT à valider (04/12/2026) |
+| 2 | 5 | Document | à choisir | à faire |
 | 2 | 6 | **Actualité** | à chercher | à faire |
