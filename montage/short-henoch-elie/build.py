@@ -203,8 +203,8 @@ t5 = LS[6] - 0.3
 cam(t5, S5)
 headline(S5, 300, X["h5"], t5 + 0.1, kicker=X["k5"], hl_t=kk("elie") - 0.3, size=170)
 sticker(S5, "veilleur", 560, 760, 300, LS[6] + 0.3, rot=-3)
-tag(S5, 70, 1250, X["t5a"], early(kk("elie") - 0.3, 6, 0.8), "", 50)
-tag(S5, 70, 1420, X["t5b"], LS[7] - 0.9, "acc", 50)
+tag(S5, 70, 1180, X["t5a"], early(kk("elie") - 0.3, 6, 0.8), "", 50)
+tag(S5, 70, 1290, X["t5b"], LS[7] - 0.9, "acc", 50)
 
 # --- S6 : ses disciples le savent (ligne 7)
 SUP.append(quote_station(S6, 6, 7, "q7", kk("disc") - 0.3, 130, 54, "foule"))
