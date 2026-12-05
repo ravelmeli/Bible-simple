@@ -7,7 +7,6 @@ Verse 34, in the World English Bible: "You yourselves know that these hands serv
 Then, in verse 35: "...you ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, 'It is more blessed to give than to receive.'"
 According to Paul, the sentence does come from Jesus. But it is a saying that the four Gospels do not record.
 How does Paul know it? The text does not say. Many scholars think it circulated by word of mouth in the first communities.
-Look at the context too. Paul is not speaking about money in general: he is speaking about helping the weak, through his work.
 Another text goes in the same direction. Second letter to the Corinthians, chapter 9, verse 7: "Let each man give according as he has determined in his heart; not grudgingly, or under compulsion; for God loves a cheerful giver."
 What stands out: giving freely, without compulsion, and with joy.
 It is not a Gospel sentence, but it is in the Bible, and Paul attributes it to Jesus.

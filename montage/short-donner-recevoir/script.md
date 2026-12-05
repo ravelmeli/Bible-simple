@@ -7,7 +7,6 @@ Verset 34, dans la Louis Segond 1910 : « Vous savez vous-mêmes que ces mains o
 Puis, au verset 35 : « Il faut soutenir les faibles, et se rappeler les paroles du Seigneur, qui a dit lui-même : Il y a plus de bonheur à donner qu'à recevoir. »
 Selon Paul, la phrase vient donc bien de Jésus. Mais c'est une parole que les quatre Évangiles ne rapportent pas.
 Comment Paul la connaît-il ? Le texte ne le dit pas. Beaucoup de chercheurs pensent qu'elle circulait de bouche à oreille dans les premières communautés.
-Regarde aussi le contexte. Paul ne parle pas d'argent en général : il parle d'aider les faibles, par son travail.
 Un autre texte va dans le même sens. Deuxième lettre aux Corinthiens, chapitre 9, verset 7 : « Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. »
 Ce qui ressort : donner librement, sans contrainte, et avec joie.
 Ce n'est pas une phrase d'Évangile, mais elle est bien dans la Bible, et Paul l'attribue à Jésus.
