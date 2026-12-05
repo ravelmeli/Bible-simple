@@ -1,0 +1,1327 @@
+[
+ {
+  "text": "Il",
+  "start": 0.0,
+  "end": 0.06
+ },
+ {
+  "text": "y",
+  "start": 0.06,
+  "end": 0.18
+ },
+ {
+  "text": "a",
+  "start": 0.18,
+  "end": 0.3
+ },
+ {
+  "text": "plus",
+  "start": 0.3,
+  "end": 0.5
+ },
+ {
+  "text": "de",
+  "start": 0.5,
+  "end": 0.64
+ },
+ {
+  "text": "bonheur",
+  "start": 0.64,
+  "end": 1.14
+ },
+ {
+  "text": "à",
+  "start": 1.14,
+  "end": 1.26
+ },
+ {
+  "text": "donner",
+  "start": 1.26,
+  "end": 1.64
+ },
+ {
+  "text": "qu'à",
+  "start": 1.64,
+  "end": 2.06
+ },
+ {
+  "text": "recevoir",
+  "start": 2.06,
+  "end": 2.52
+ },
+ {
+  "text": "beaucoup",
+  "start": 2.929,
+  "end": 3.309
+ },
+ {
+  "text": "l'attribuent",
+  "start": 3.309,
+  "end": 3.789
+ },
+ {
+  "text": "à",
+  "start": 3.789,
+  "end": 3.909
+ },
+ {
+  "text": "Jésus,",
+  "start": 3.909,
+  "end": 4.189
+ },
+ {
+  "text": "mais",
+  "start": 4.249,
+  "end": 4.629
+ },
+ {
+  "text": "cette",
+  "start": 4.629,
+  "end": 4.809
+ },
+ {
+  "text": "phrase",
+  "start": 4.809,
+  "end": 5.069
+ },
+ {
+  "text": "n'est",
+  "start": 5.069,
+  "end": 5.309
+ },
+ {
+  "text": "dans",
+  "start": 5.309,
+  "end": 5.429
+ },
+ {
+  "text": "aucun",
+  "start": 5.429,
+  "end": 5.809
+ },
+ {
+  "text": "des",
+  "start": 5.809,
+  "end": 6.169
+ },
+ {
+  "text": "quatre",
+  "start": 6.169,
+  "end": 6.369
+ },
+ {
+  "text": "Évangiles.",
+  "start": 6.369,
+  "end": 6.829
+ },
+ {
+  "text": "Ce",
+  "start": 7.229,
+  "end": 7.609
+ },
+ {
+  "text": "week-end,",
+  "start": 7.609,
+  "end": 8.029
+ },
+ {
+  "text": "le",
+  "start": 8.109,
+  "end": 8.329
+ },
+ {
+  "text": "Téléthon",
+  "start": 8.329,
+  "end": 8.709
+ },
+ {
+  "text": "rappelle",
+  "start": 8.709,
+  "end": 8.889
+ },
+ {
+  "text": "ce",
+  "start": 8.889,
+  "end": 9.109
+ },
+ {
+  "text": "que",
+  "start": 9.109,
+  "end": 9.209
+ },
+ {
+  "text": "donner",
+  "start": 9.269,
+  "end": 9.469
+ },
+ {
+  "text": "veut",
+  "start": 9.469,
+  "end": 9.569
+ },
+ {
+  "text": "dire.",
+  "start": 9.569,
+  "end": 9.749
+ },
+ {
+  "text": "Alors,",
+  "start": 10.169,
+  "end": 10.489
+ },
+ {
+  "text": "d'où",
+  "start": 10.529,
+  "end": 11.089
+ },
+ {
+  "text": "vient",
+  "start": 11.089,
+  "end": 11.229
+ },
+ {
+  "text": "cette",
+  "start": 11.229,
+  "end": 11.409
+ },
+ {
+  "text": "phrase",
+  "start": 11.409,
+  "end": 11.889
+ },
+ {
+  "text": "Cherchons-la.",
+  "start": 12.469,
+  "end": 12.949
+ },
+ {
+  "text": "Elle",
+  "start": 13.269,
+  "end": 13.649
+ },
+ {
+  "text": "n'est",
+  "start": 13.649,
+  "end": 13.849
+ },
+ {
+  "text": "ni",
+  "start": 13.849,
+  "end": 14.009
+ },
+ {
+  "text": "dans",
+  "start": 14.009,
+  "end": 14.209
+ },
+ {
+  "text": "Matthieu,",
+  "start": 14.209,
+  "end": 14.549
+ },
+ {
+  "text": "ni",
+  "start": 14.589,
+  "end": 15.049
+ },
+ {
+  "text": "dans",
+  "start": 15.049,
+  "end": 15.249
+ },
+ {
+  "text": "Marc,",
+  "start": 15.249,
+  "end": 15.489
+ },
+ {
+  "text": "ni",
+  "start": 15.589,
+  "end": 15.949
+ },
+ {
+  "text": "dans",
+  "start": 15.949,
+  "end": 16.149
+ },
+ {
+  "text": "Luc,",
+  "start": 16.149,
+  "end": 16.329
+ },
+ {
+  "text": "ni",
+  "start": 16.409,
+  "end": 16.789
+ },
+ {
+  "text": "dans",
+  "start": 16.789,
+  "end": 16.989
+ },
+ {
+  "text": "Jean.",
+  "start": 16.989,
+  "end": 17.149
+ },
+ {
+  "text": "Elle",
+  "start": 17.589,
+  "end": 17.969
+ },
+ {
+  "text": "se",
+  "start": 17.969,
+  "end": 18.109
+ },
+ {
+  "text": "trouve",
+  "start": 18.109,
+  "end": 18.469
+ },
+ {
+  "text": "ailleurs",
+  "start": 18.469,
+  "end": 19.109
+ },
+ {
+  "text": "dans",
+  "start": 19.109,
+  "end": 19.549
+ },
+ {
+  "text": "le",
+  "start": 19.549,
+  "end": 19.649
+ },
+ {
+  "text": "livre",
+  "start": 19.649,
+  "end": 19.909
+ },
+ {
+  "text": "des",
+  "start": 19.909,
+  "end": 20.049
+ },
+ {
+  "text": "Actes",
+  "start": 20.049,
+  "end": 20.429
+ },
+ {
+  "text": "des",
+  "start": 20.429,
+  "end": 20.529
+ },
+ {
+  "text": "Apôtres,",
+  "start": 20.529,
+  "end": 21.009
+ },
+ {
+  "text": "chapitre",
+  "start": 21.029,
+  "end": 21.589
+ },
+ {
+  "text": "20,",
+  "start": 21.589,
+  "end": 21.729
+ },
+ {
+  "text": "verset",
+  "start": 21.829,
+  "end": 22.369
+ },
+ {
+  "text": "35.",
+  "start": 22.369,
+  "end": 22.609
+ },
+ {
+  "text": "Paul",
+  "start": 22.96,
+  "end": 23.34
+ },
+ {
+  "text": "parle",
+  "start": 23.34,
+  "end": 23.56
+ },
+ {
+  "text": "aux",
+  "start": 23.56,
+  "end": 23.66
+ },
+ {
+  "text": "responsables",
+  "start": 23.66,
+  "end": 24.18
+ },
+ {
+  "text": "de",
+  "start": 24.18,
+  "end": 24.28
+ },
+ {
+  "text": "l'Église",
+  "start": 24.28,
+  "end": 24.56
+ },
+ {
+  "text": "d'Éphèse,",
+  "start": 24.56,
+  "end": 24.94
+ },
+ {
+  "text": "avant",
+  "start": 25.08,
+  "end": 25.36
+ },
+ {
+  "text": "de",
+  "start": 25.36,
+  "end": 25.5
+ },
+ {
+  "text": "les",
+  "start": 25.5,
+  "end": 25.54
+ },
+ {
+  "text": "quitter.",
+  "start": 25.54,
+  "end": 25.78
+ },
+ {
+  "text": "Il",
+  "start": 26.2,
+  "end": 26.58
+ },
+ {
+  "text": "leur",
+  "start": 26.58,
+  "end": 26.74
+ },
+ {
+  "text": "rappelle",
+  "start": 26.74,
+  "end": 27.02
+ },
+ {
+  "text": "qu'il",
+  "start": 27.02,
+  "end": 27.24
+ },
+ {
+  "text": "a",
+  "start": 27.24,
+  "end": 27.3
+ },
+ {
+  "text": "travaillé",
+  "start": 27.3,
+  "end": 27.7
+ },
+ {
+  "text": "de",
+  "start": 27.7,
+  "end": 27.78
+ },
+ {
+  "text": "ses",
+  "start": 27.78,
+  "end": 27.9
+ },
+ {
+  "text": "mains.",
+  "start": 27.9,
+  "end": 28.08
+ },
+ {
+  "text": "Verset",
+  "start": 28.54,
+  "end": 28.94
+ },
+ {
+  "text": "34,",
+  "start": 28.94,
+  "end": 29.22
+ },
+ {
+  "text": "dans",
+  "start": 29.42,
+  "end": 29.62
+ },
+ {
+  "text": "la",
+  "start": 29.62,
+  "end": 29.72
+ },
+ {
+  "text": "Louis",
+  "start": 29.72,
+  "end": 29.88
+ },
+ {
+  "text": "Segond",
+  "start": 29.88,
+  "end": 30.06
+ },
+ {
+  "text": "1910",
+  "start": 30.2,
+  "end": 30.7
+ },
+ {
+  "text": "Vous",
+  "start": 30.98,
+  "end": 31.48
+ },
+ {
+  "text": "savez",
+  "start": 31.48,
+  "end": 31.76
+ },
+ {
+  "text": "vous-mêmes",
+  "start": 31.76,
+  "end": 32.08
+ },
+ {
+  "text": "que",
+  "start": 32.08,
+  "end": 32.34
+ },
+ {
+  "text": "ces",
+  "start": 32.34,
+  "end": 32.44
+ },
+ {
+  "text": "mains",
+  "start": 32.44,
+  "end": 32.64
+ },
+ {
+  "text": "ont",
+  "start": 32.64,
+  "end": 32.76
+ },
+ {
+  "text": "pourvu",
+  "start": 32.76,
+  "end": 33.2
+ },
+ {
+  "text": "à",
+  "start": 33.2,
+  "end": 33.3
+ },
+ {
+  "text": "mes",
+  "start": 33.3,
+  "end": 33.38
+ },
+ {
+  "text": "besoins",
+  "start": 33.38,
+  "end": 33.72
+ },
+ {
+  "text": "et",
+  "start": 33.72,
+  "end": 34.04
+ },
+ {
+  "text": "à",
+  "start": 34.04,
+  "end": 34.14
+ },
+ {
+  "text": "ceux",
+  "start": 34.14,
+  "end": 34.32
+ },
+ {
+  "text": "des",
+  "start": 34.32,
+  "end": 34.44
+ },
+ {
+  "text": "personnes",
+  "start": 34.44,
+  "end": 34.68
+ },
+ {
+  "text": "qui",
+  "start": 34.68,
+  "end": 34.86
+ },
+ {
+  "text": "étaient",
+  "start": 34.86,
+  "end": 34.98
+ },
+ {
+  "text": "avec",
+  "start": 34.98,
+  "end": 35.22
+ },
+ {
+  "text": "moi.",
+  "start": 35.22,
+  "end": 36.28
+ },
+ {
+  "text": "Puis,",
+  "start": 36.28,
+  "end": 36.46
+ },
+ {
+  "text": "au",
+  "start": 36.48,
+  "end": 36.58
+ },
+ {
+  "text": "verset",
+  "start": 36.58,
+  "end": 36.84
+ },
+ {
+  "text": "35",
+  "start": 36.84,
+  "end": 37.08
+ },
+ {
+  "text": "Il",
+  "start": 37.52,
+  "end": 37.86
+ },
+ {
+  "text": "faut",
+  "start": 37.86,
+  "end": 38.04
+ },
+ {
+  "text": "soutenir",
+  "start": 38.04,
+  "end": 38.48
+ },
+ {
+  "text": "les",
+  "start": 38.48,
+  "end": 38.6
+ },
+ {
+  "text": "faibles,",
+  "start": 38.6,
+  "end": 38.86
+ },
+ {
+  "text": "et",
+  "start": 38.86,
+  "end": 39.24
+ },
+ {
+  "text": "se",
+  "start": 39.24,
+  "end": 39.36
+ },
+ {
+  "text": "rappeler",
+  "start": 39.36,
+  "end": 39.8
+ },
+ {
+  "text": "les",
+  "start": 39.8,
+  "end": 39.92
+ },
+ {
+  "text": "paroles",
+  "start": 39.92,
+  "end": 40.26
+ },
+ {
+  "text": "du",
+  "start": 40.26,
+  "end": 40.36
+ },
+ {
+  "text": "Seigneur,",
+  "start": 40.36,
+  "end": 40.8
+ },
+ {
+  "text": "qui",
+  "start": 40.8,
+  "end": 41.1
+ },
+ {
+  "text": "a",
+  "start": 41.1,
+  "end": 41.2
+ },
+ {
+  "text": "dit",
+  "start": 41.2,
+  "end": 41.36
+ },
+ {
+  "text": "lui-même",
+  "start": 41.36,
+  "end": 41.74
+ },
+ {
+  "text": "Il",
+  "start": 42.22,
+  "end": 42.34
+ },
+ {
+  "text": "y",
+  "start": 42.34,
+  "end": 42.46
+ },
+ {
+  "text": "a",
+  "start": 42.46,
+  "end": 42.56
+ },
+ {
+  "text": "plus",
+  "start": 42.56,
+  "end": 42.74
+ },
+ {
+  "text": "de",
+  "start": 42.74,
+  "end": 42.9
+ },
+ {
+  "text": "bonheur",
+  "start": 42.9,
+  "end": 43.3
+ },
+ {
+  "text": "à",
+  "start": 43.3,
+  "end": 43.42
+ },
+ {
+  "text": "donner",
+  "start": 43.42,
+  "end": 43.74
+ },
+ {
+  "text": "qu'à",
+  "start": 43.74,
+  "end": 44.1
+ },
+ {
+  "text": "recevoir.",
+  "start": 44.1,
+  "end": 45.42
+ },
+ {
+  "text": "Selon",
+  "start": 45.42,
+  "end": 45.72
+ },
+ {
+  "text": "Paul,",
+  "start": 45.72,
+  "end": 45.88
+ },
+ {
+  "text": "la",
+  "start": 46.0,
+  "end": 46.22
+ },
+ {
+  "text": "phrase",
+  "start": 46.22,
+  "end": 46.46
+ },
+ {
+  "text": "vient",
+  "start": 46.46,
+  "end": 46.64
+ },
+ {
+  "text": "donc",
+  "start": 46.64,
+  "end": 46.78
+ },
+ {
+  "text": "bien",
+  "start": 46.78,
+  "end": 46.94
+ },
+ {
+  "text": "de",
+  "start": 46.94,
+  "end": 47.1
+ },
+ {
+  "text": "Jésus.",
+  "start": 47.1,
+  "end": 47.4
+ },
+ {
+  "text": "Mais",
+  "start": 47.66,
+  "end": 48.06
+ },
+ {
+  "text": "c'est",
+  "start": 48.06,
+  "end": 48.28
+ },
+ {
+  "text": "une",
+  "start": 48.28,
+  "end": 48.34
+ },
+ {
+  "text": "parole",
+  "start": 48.34,
+  "end": 48.56
+ },
+ {
+  "text": "que",
+  "start": 48.56,
+  "end": 48.74
+ },
+ {
+  "text": "les",
+  "start": 48.74,
+  "end": 48.82
+ },
+ {
+  "text": "quatre",
+  "start": 48.82,
+  "end": 49.08
+ },
+ {
+  "text": "Évangiles",
+  "start": 49.08,
+  "end": 49.5
+ },
+ {
+  "text": "ne",
+  "start": 49.5,
+  "end": 49.6
+ },
+ {
+  "text": "rapportent",
+  "start": 49.6,
+  "end": 49.96
+ },
+ {
+  "text": "pas.",
+  "start": 49.96,
+  "end": 50.1
+ },
+ {
+  "text": "Comment",
+  "start": 50.532,
+  "end": 50.932
+ },
+ {
+  "text": "Paul",
+  "start": 50.932,
+  "end": 51.212
+ },
+ {
+  "text": "la",
+  "start": 51.212,
+  "end": 51.372
+ },
+ {
+  "text": "connaît-il",
+  "start": 51.372,
+  "end": 51.832
+ },
+ {
+  "text": "Le",
+  "start": 51.852,
+  "end": 52.352
+ },
+ {
+  "text": "texte",
+  "start": 52.352,
+  "end": 52.652
+ },
+ {
+  "text": "ne",
+  "start": 52.652,
+  "end": 52.732
+ },
+ {
+  "text": "le",
+  "start": 52.732,
+  "end": 52.832
+ },
+ {
+  "text": "dit",
+  "start": 52.832,
+  "end": 52.892
+ },
+ {
+  "text": "pas.",
+  "start": 52.892,
+  "end": 53.012
+ },
+ {
+  "text": "Beaucoup",
+  "start": 53.485,
+  "end": 53.885
+ },
+ {
+  "text": "de",
+  "start": 53.885,
+  "end": 53.985
+ },
+ {
+  "text": "chercheurs",
+  "start": 53.985,
+  "end": 54.325
+ },
+ {
+  "text": "pensent",
+  "start": 54.325,
+  "end": 54.605
+ },
+ {
+  "text": "qu'elle",
+  "start": 54.605,
+  "end": 54.705
+ },
+ {
+  "text": "circulait",
+  "start": 54.705,
+  "end": 55.145
+ },
+ {
+  "text": "de",
+  "start": 55.145,
+  "end": 55.245
+ },
+ {
+  "text": "bouche",
+  "start": 55.245,
+  "end": 55.485
+ },
+ {
+  "text": "à",
+  "start": 55.485,
+  "end": 55.565
+ },
+ {
+  "text": "oreille",
+  "start": 55.565,
+  "end": 55.865
+ },
+ {
+  "text": "dans",
+  "start": 55.865,
+  "end": 56.105
+ },
+ {
+  "text": "les",
+  "start": 56.105,
+  "end": 56.225
+ },
+ {
+  "text": "premières",
+  "start": 56.225,
+  "end": 56.545
+ },
+ {
+  "text": "communautés.",
+  "start": 56.545,
+  "end": 57.025
+ },
+ {
+  "text": "Un",
+  "start": 57.465,
+  "end": 57.705
+ },
+ {
+  "text": "autre",
+  "start": 57.705,
+  "end": 57.925
+ },
+ {
+  "text": "texte",
+  "start": 57.925,
+  "end": 58.285
+ },
+ {
+  "text": "va",
+  "start": 58.285,
+  "end": 58.325
+ },
+ {
+  "text": "dans",
+  "start": 58.325,
+  "end": 58.445
+ },
+ {
+  "text": "le",
+  "start": 58.445,
+  "end": 58.505
+ },
+ {
+  "text": "même",
+  "start": 58.505,
+  "end": 58.605
+ },
+ {
+  "text": "sens.",
+  "start": 58.605,
+  "end": 58.825
+ },
+ {
+  "text": "Deuxième",
+  "start": 59.265,
+  "end": 59.665
+ },
+ {
+  "text": "lettre",
+  "start": 59.665,
+  "end": 59.885
+ },
+ {
+  "text": "aux",
+  "start": 59.885,
+  "end": 59.985
+ },
+ {
+  "text": "Corinthiens,",
+  "start": 59.985,
+  "end": 60.405
+ },
+ {
+  "text": "chapitre",
+  "start": 60.445,
+  "end": 60.985
+ },
+ {
+  "text": "9,",
+  "start": 60.985,
+  "end": 61.145
+ },
+ {
+  "text": "verset",
+  "start": 61.285,
+  "end": 61.625
+ },
+ {
+  "text": "7",
+  "start": 61.625,
+  "end": 61.825
+ },
+ {
+  "text": "Que",
+  "start": 62.261,
+  "end": 62.341
+ },
+ {
+  "text": "chacun",
+  "start": 62.341,
+  "end": 62.601
+ },
+ {
+  "text": "donne",
+  "start": 62.601,
+  "end": 62.961
+ },
+ {
+  "text": "comme",
+  "start": 62.961,
+  "end": 63.101
+ },
+ {
+  "text": "il",
+  "start": 63.101,
+  "end": 63.241
+ },
+ {
+  "text": "l'a",
+  "start": 63.241,
+  "end": 63.401
+ },
+ {
+  "text": "résolu",
+  "start": 63.401,
+  "end": 63.741
+ },
+ {
+  "text": "en",
+  "start": 63.741,
+  "end": 63.841
+ },
+ {
+  "text": "son",
+  "start": 63.841,
+  "end": 63.981
+ },
+ {
+  "text": "cœur,",
+  "start": 63.981,
+  "end": 64.221
+ },
+ {
+  "text": "sans",
+  "start": 64.381,
+  "end": 64.881
+ },
+ {
+  "text": "tristesse",
+  "start": 64.881,
+  "end": 65.381
+ },
+ {
+  "text": "ni",
+  "start": 65.381,
+  "end": 65.781
+ },
+ {
+  "text": "contrainte",
+  "start": 65.781,
+  "end": 66.281
+ },
+ {
+  "text": "car",
+  "start": 66.741,
+  "end": 66.941
+ },
+ {
+  "text": "Dieu",
+  "start": 66.941,
+  "end": 67.261
+ },
+ {
+  "text": "aime",
+  "start": 67.261,
+  "end": 67.561
+ },
+ {
+  "text": "celui",
+  "start": 67.561,
+  "end": 67.821
+ },
+ {
+  "text": "qui",
+  "start": 67.821,
+  "end": 68.021
+ },
+ {
+  "text": "donne",
+  "start": 68.021,
+  "end": 68.221
+ },
+ {
+  "text": "avec",
+  "start": 68.221,
+  "end": 68.541
+ },
+ {
+  "text": "joie.",
+  "start": 68.541,
+  "end": 69.761
+ },
+ {
+  "text": "Ce",
+  "start": 69.761,
+  "end": 69.861
+ },
+ {
+  "text": "qui",
+  "start": 69.861,
+  "end": 69.881
+ },
+ {
+  "text": "ressort",
+  "start": 69.881,
+  "end": 70.321
+ },
+ {
+  "text": "donner",
+  "start": 70.361,
+  "end": 70.901
+ },
+ {
+  "text": "librement,",
+  "start": 70.901,
+  "end": 71.401
+ },
+ {
+  "text": "sans",
+  "start": 71.461,
+  "end": 71.921
+ },
+ {
+  "text": "contrainte,",
+  "start": 71.921,
+  "end": 72.461
+ },
+ {
+  "text": "et",
+  "start": 72.461,
+  "end": 72.781
+ },
+ {
+  "text": "avec",
+  "start": 72.781,
+  "end": 73.021
+ },
+ {
+  "text": "joie.",
+  "start": 73.021,
+  "end": 73.261
+ },
+ {
+  "text": "Ce",
+  "start": 73.821,
+  "end": 74.221
+ },
+ {
+  "text": "n'est",
+  "start": 74.221,
+  "end": 74.381
+ },
+ {
+  "text": "pas",
+  "start": 74.381,
+  "end": 74.481
+ },
+ {
+  "text": "une",
+  "start": 74.481,
+  "end": 74.621
+ },
+ {
+  "text": "phrase",
+  "start": 74.621,
+  "end": 74.821
+ },
+ {
+  "text": "d'Évangile,",
+  "start": 74.821,
+  "end": 75.281
+ },
+ {
+  "text": "mais",
+  "start": 75.301,
+  "end": 75.701
+ },
+ {
+  "text": "elle",
+  "start": 75.701,
+  "end": 75.841
+ },
+ {
+  "text": "est",
+  "start": 75.841,
+  "end": 75.921
+ },
+ {
+  "text": "bien",
+  "start": 75.921,
+  "end": 76.081
+ },
+ {
+  "text": "dans",
+  "start": 76.081,
+  "end": 76.221
+ },
+ {
+  "text": "la",
+  "start": 76.221,
+  "end": 76.321
+ },
+ {
+  "text": "Bible,",
+  "start": 76.321,
+  "end": 76.481
+ },
+ {
+  "text": "et",
+  "start": 76.481,
+  "end": 76.841
+ },
+ {
+  "text": "Paul",
+  "start": 76.841,
+  "end": 77.101
+ },
+ {
+  "text": "l'attribue",
+  "start": 77.101,
+  "end": 77.501
+ },
+ {
+  "text": "à",
+  "start": 77.501,
+  "end": 77.581
+ },
+ {
+  "text": "Jésus.",
+  "start": 77.581,
+  "end": 77.801
+ },
+ {
+  "text": "Si",
+  "start": 78.281,
+  "end": 78.681
+ },
+ {
+  "text": "ce",
+  "start": 78.681,
+  "end": 78.821
+ },
+ {
+  "text": "genre",
+  "start": 78.821,
+  "end": 78.981
+ },
+ {
+  "text": "de",
+  "start": 78.981,
+  "end": 79.081
+ },
+ {
+  "text": "détail",
+  "start": 79.081,
+  "end": 79.321
+ },
+ {
+  "text": "te",
+  "start": 79.321,
+  "end": 79.421
+ },
+ {
+  "text": "surprend,",
+  "start": 79.421,
+  "end": 79.741
+ },
+ {
+  "text": "abonne-toi",
+  "start": 79.821,
+  "end": 80.501
+ },
+ {
+  "text": "d'autres",
+  "start": 80.581,
+  "end": 81.161
+ },
+ {
+  "text": "t'attendent.",
+  "start": 81.161,
+  "end": 81.621
+ }
+]

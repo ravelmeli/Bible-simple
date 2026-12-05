@@ -199,7 +199,7 @@ tag(S3, 70, 1250, X["t3"], early(kk("actes") - 0.3, 4, 0.9), "acc", 50)
 t4 = LS[5] - 0.3
 cam(t4, S4)
 headline(S4, 300, X["h4"], t4 + 0.1, kicker=X["k4"], hl_t=kk("paul") - 0.3, size=112)
-sticker(S4, "scribe", 700, 620, 200, LS[5] + 0.3, rot=3)
+sticker(S4, "scribe", 760, 540, 180, LS[5] + 0.3, rot=3)
 tag(S4, 70, 820, X["t4a"], early(kk("paul") + 0.6, 5, 1.6), "", 50)
 tag(S4, 70, 990, X["t4b"], kk("mains") - 0.5, "acc", 50)
 
