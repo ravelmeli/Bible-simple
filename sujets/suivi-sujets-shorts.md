@@ -49,4 +49,4 @@ Règle donnée par l'utilisateur le 27/11/2026, indépendante du cycle des vidé
 | 1 | 3 | **Actualité** (Google Trends, 27/11/2026) | Black Friday : « L'argent est la racine de tous les maux » (1 Timothée 6.10) | brouillons 1080p envoyés le 27/11/2026 |
 | 2 | 4 | Document | n° 20 : Hénoc et Élie, « ces 2 hommes n'ont pas de tombe dans la Bible » | brouillons 1080p FR/EN/IT envoyés le 04/12/2026 |
 | 2 | 5 | Document | n° 24 : « Jésus n'était peut-être pas charpentier » (tekton) | brouillons 1080p FR/EN/IT en cours d'envoi (04/12/2026) |
-| 2 | 6 | **Actualité** (Google Trends 04/12/2026 : Noël) | proposé : « Les Rois mages : la Bible ne dit pas qu'ils étaient trois » (Matthieu 2) | à valider par l'utilisateur avant d'écrire |
+| 2 | 6 | **Actualité** (Google Trends FR 05/12/2026 : « téléthon 2026 », 2000+) | « Il y a plus de bonheur à donner qu'à recevoir » : pas dans les Évangiles (Actes 20.35) — remplace la proposition « Rois mages » | scripts FR/EN/IT écrits (05/12/2026), à valider |
