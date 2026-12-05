@@ -50,6 +50,6 @@ Règle donnée par l'utilisateur le 27/11/2026, indépendante du cycle des vidé
 | 2 | 4 | Document | n° 20 : Hénoc et Élie, « ces 2 hommes n'ont pas de tombe dans la Bible » | brouillons 1080p FR/EN/IT envoyés le 04/12/2026 |
 | 2 | 5 | Document | n° 24 : « Jésus n'était peut-être pas charpentier » (tekton) | brouillons 1080p FR/EN/IT envoyés le 04/12/2026 |
 | 2 | 6 | **Actualité** (Google Trends FR 05/12/2026 : « téléthon 2026 », 2000+) | « Il y a plus de bonheur à donner qu'à recevoir » : pas dans les Évangiles (Actes 20.35) — remplace la proposition « Rois mages » | brouillons 1080p FR/EN/IT (05/12/2026) |
-| 3 | 7 | Document | n° 26 : « Pierre était marié » (Marc 1.30, 1 Corinthiens 9.5) | scripts FR/EN/IT à valider (05/12/2026) |
+| 3 | 7 | Document | n° 26 : « Pierre était marié » (Marc 1.30, 1 Corinthiens 9.5) | brouillons 1080p FR/EN/IT (05/12/2026) |
 | 3 | 8 | Document | à choisir | à faire |
 | 3 | 9 | **Actualité** | à chercher | à faire |
