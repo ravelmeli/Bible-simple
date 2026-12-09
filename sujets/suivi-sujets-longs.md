@@ -28,7 +28,7 @@ Règle donnée par l'utilisateur le 25/11/2026. Le compteur démarre avec la vid
 | Cycle | N° | Type | Sujet | État |
 |---|---|---|---|---|
 | 1 | 1 | Document | 666 : Pourquoi tout ce qu'on vous a raconté est FAUX | FR, EN, IT en brouillon |
-| 1 | 2 | Document | « Ne jugez point » : ce que Jésus voulait vraiment dire dans Matthieu 7 (n° 15, section « Versets et concepts mal compris », `montage/video-ne-jugez-point/`) — choisi à la place de Jérémie 29:11 (déjà traité en short) | script FR à valider (08/12/2026) |
+| 1 | 2 | Document | « Ne jugez point » : ce que Jésus voulait vraiment dire dans Matthieu 7 (n° 15, section « Versets et concepts mal compris », `montage/video-ne-jugez-point/`) — choisi à la place de Jérémie 29:11 (déjà traité en short) | FR : brouillon 1080p envoyé (voix à régénérer pour Mt 7.3-4) ; EN : brouillon 1080p envoyé (09/12/2026) ; IT : à la demande |
 | 1 | 3 | **Actualité** (Google Trends) | à chercher et à envoyer à l'utilisateur pour validation | à faire |
 | 2 | 4-5 | Document | à choisir | à faire |
 | 2 | 6 | **Actualité** | à chercher | à faire |
