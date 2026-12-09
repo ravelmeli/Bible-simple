@@ -158,7 +158,7 @@ IT = {
     8: [("t", "Putting the words back in setting", "setting")],
     9: [("a", "The Sermon on the Mount", "Sermon"), ("t", "Matthew 5 to 7", "chapter")],
     10: [("t", "Anger · forgiveness", "anger"), ("t", "Money · prayer", "money"), ("a", "How his followers live", "live")],
-    11: [("q", "Matthew 5:7" + BIB, "“Blessed are the merciful, for they shall obtain mercy.”", "Blessed")],
+    11: [("q", "Matthew 5:7" + BIB, "“Blessed are the merciful, for they shall obtain mercy.”", "for")],
     12: [("a", "The theme: mercy", "mercy"), ("t", "Not a rulebook for courts", "courts")],
     13: [],
     14: [("a", "Judge + condemn", "condemn"), ("t", "The two verbs go together", "together")],
