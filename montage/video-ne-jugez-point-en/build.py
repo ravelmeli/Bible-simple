@@ -160,7 +160,7 @@ IT = {
     10: [("t", "Anger · forgiveness", "anger"), ("t", "Money · prayer", "money"), ("a", "How his followers live", "live")],
     11: [("q", "Matthew 5:7" + BIB, "“Blessed are the merciful, for they shall obtain mercy.”", "Blessed")],
     12: [("a", "The theme: mercy", "mercy"), ("t", "Not a rulebook for courts", "courts")],
-    13: [("q", "Luke 6:37" + BIB, "“Don't judge, and you won't be judged. Don't condemn, and you won't be condemned. Set free, and you will be set free.”", "Don't")],
+    13: [],
     14: [("a", "Judge + condemn", "condemn"), ("t", "The two verbs go together", "together")],
     15: [("q", "Luke 6:36" + BIB, "“Therefore be merciful, even as your Father is also merciful.”", "Therefore")],
     16: [("a", "The command is tied to mercy", "mercy"), ("t", "It speaks of condemning", "condemning")],
