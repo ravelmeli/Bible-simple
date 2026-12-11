@@ -139,7 +139,7 @@ else:
              h8=["[Ipotesi],", "non certezze"], k8="Perché quel giorno?", st8="Ipotesi", t8a="Un calcolo dal 25 marzo", t8b="Feste romane del solstizio", c8="Gli storici ne discutono ancora",
              h9=["Ciò che il testo", "[dice]"], k9="Sulla nascita", t9a="Nato a Betleem", t9b="Ai tempi di Erode", t9c="Pastori avvisati",
              h10=["Luca [2,11]"], k10="La notizia", r10="Luca 2,11 · Riveduta", q10="« Oggi, nella città di Davide, v'è nato un Salvatore, che è Cristo, il Signore. »",
-             h11=["Ciò che", "[non dice]"], k11="Il giorno della nascita", t11a="Il giorno esatto", c11="Natale il 25 dicembre: una tradizione della Chiesa",
+             h11=["Ciò che", "[non dice]"], k11="Il giorno della nascita", t11a="Il giorno esatto", st11="Tradizione della Chiesa",
              h12=["Ciò che [conta]"], k12="Per i Vangeli", t12a="Non il calendario", t12b="Colui che è nato",
              end=("Iscriviti", "La Bibbia<br />[Semplice]", "Iscriviti"), chap=("I testi", "L'origine del 25 dicembre", "Ciò che conta"))
 
@@ -214,7 +214,7 @@ tag(S6, 70, 1030, X["t6b"], LS[6] + (LS[7] - LS[6]) * 0.62, "acc", 52)
 t7 = LS[7] - 0.3
 cam(t7, S7)
 headline(S7, 300, X["h7"], t7 + 0.1, kicker=X["k7"], hl_t=kk("dec7") - 0.3, size=104)
-sticker(S7, "soldat", 760, 640, 200, LS[8] + 0.2, rot=3)
+sticker(S7, "soldat", 760, 640, 200, LS[7] + 0.1, rot=3)
 stamp(S7, 120, 900, X["st7"], kk("rome") - 0.3, rot=-3, size=60)
 tag(S7, 70, 1100, X["t7a"], kk("siecle") - 0.2, "", 54)
 tag(S7, 70, 1270, X["t7b"], kk("trois") - 0.2, "acc", 54)
@@ -226,8 +226,6 @@ headline(S8, 300, X["h8"], t8 + 0.1, kicker=X["k8"], hl_t=kk("hyp") - 0.3, size=
 stamp(S8, 120, 880, X["st8"], kk("hyp") + 0.0, rot=-3, size=54)
 tag(S8, 70, 1050, X["t8a"], kk("mars") - 0.5, "", 50)
 tag(S8, 70, 1220, X["t8b"], kk("sol") - 0.5, "acc", 50)
-c8 = put(S8, 70, 1400, X["c8"], "card", "width:940px;font-size:52px")
-blur_in(c8, kk("deb") - 0.3, 14)
 
 # --- S9 : ce que le texte dit (ligne 11)
 t9 = LS[11] - 0.3
@@ -245,8 +243,7 @@ t11 = LS[13] - 0.3
 cam(t11, S11)
 headline(S11, 300, X["h11"], t11 + 0.1, kicker=X["k11"], hl_t=kk("nepas") - 0.3, size=104)
 tag(S11, 70, 860, X["t11a"], kk("jour13") - 0.4, "acc", 56)
-c11 = put(S11, 70, 1100, X["c11"], "card", "width:940px;font-size:52px")
-blur_in(c11, kk("trad") - 0.8, 14)
+stamp(S11, 120, 1100, X["st11"], kk("trad") - 0.3, rot=-3, size=60)
 
 # --- S12 : l'essentiel (lignes 15-16)
 t12 = LS[15] - 0.3

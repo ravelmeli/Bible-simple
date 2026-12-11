@@ -108,7 +108,7 @@ elif LANG == "en":
     K = dict(hook=(1, "December"), jour2=(2, "day"), mois2=(2, "month"), q3=(3, "Now"), v3=(3, "verse"), regne=(4, "reign"), date4=(4, "date"),
              luc5=(5, "Luke"), q5=(5, "There"), indice=(6, "hint"), saison=(6, "season"), dec7=(7, "December"),
              rome=(8, "Rome"), siecle=(8, "fourth"), trois=(8, "three"), hyp=(9, "hypotheses"), mars=(9, "March"), sol=(9, "midwinter"), deb=(10, "debate"),
-             dit=(11, "says"), beth=(11, "Bethlehem"), her=(11, "Herod"), berg=(11, "shepherds"), luc12=(12, "Luke"), q12=(12, "For"),
+             dit=(11, "says"), beth=(11, "Bethlehem"), her=(11, "Herod"), berg=(11, "shepherds"), luc12=(12, "Luke"), q12=(12, "is"),
              nepas=(13, "doesn't"), jour13=(13, "day"), trad=(14, "tradition"), cal=(15, "calendar"), ne=(15, "born"), abo=(16, "Subscribe"))
     X = dict(h1=["Was Jesus born", "on [December 25] ?"], k1="What the Bible says", st1="No date",
              h2=["No [day]", "No month"], k2="In the Gospels", t2a="No day", t2b="No month",
@@ -120,7 +120,7 @@ elif LANG == "en":
              h8=["[Hypotheses],", "not certainties"], k8="Why that day?", st8="Hypothesis", t8a="A calculation from March 25", t8b="Roman midwinter festivals", c8="Historians still debate it",
              h9=["What the text", "[says]"], k9="About the birth", t9a="Born in Bethlehem", t9b="In the days of Herod", t9c="Shepherds told the news",
              h10=["Luke [2:11]"], k10="The news", r10="Luke 2:11 · World English Bible", q10="“For there is born to you today, in David's city, a Savior, who is Christ the Lord.”",
-             h11=["What it", "[doesn't say]"], k11="The day of the birth", t11a="The exact day", c11="Christmas on December 25: a tradition of the Church",
+             h11=["What it", "[doesn't say]"], k11="The day of the birth", t11a="The exact day", st11="Tradition of the Church",
              h12=["What [matters]"], k12="For the Gospels", t12a="Not the calendar", t12b="The one who was born",
              end=("Subscribe", "Faith<br />[Engineering]", "Subscribe"), chap=("The texts", "Origin of December 25", "What matters"))
 else:
@@ -214,7 +214,7 @@ tag(S6, 70, 1030, X["t6b"], LS[6] + (LS[7] - LS[6]) * 0.62, "acc", 52)
 t7 = LS[7] - 0.3
 cam(t7, S7)
 headline(S7, 300, X["h7"], t7 + 0.1, kicker=X["k7"], hl_t=kk("dec7") - 0.3, size=104)
-sticker(S7, "soldat", 760, 640, 200, LS[8] + 0.2, rot=3)
+sticker(S7, "soldat", 760, 640, 200, LS[7] + 0.1, rot=3)
 stamp(S7, 120, 900, X["st7"], kk("rome") - 0.3, rot=-3, size=60)
 tag(S7, 70, 1100, X["t7a"], kk("siecle") - 0.2, "", 54)
 tag(S7, 70, 1270, X["t7b"], kk("trois") - 0.2, "acc", 54)
@@ -226,8 +226,6 @@ headline(S8, 300, X["h8"], t8 + 0.1, kicker=X["k8"], hl_t=kk("hyp") - 0.3, size=
 stamp(S8, 120, 880, X["st8"], kk("hyp") + 0.0, rot=-3, size=54)
 tag(S8, 70, 1050, X["t8a"], kk("mars") - 0.5, "", 50)
 tag(S8, 70, 1220, X["t8b"], kk("sol") - 0.5, "acc", 50)
-c8 = put(S8, 70, 1400, X["c8"], "card", "width:940px;font-size:52px")
-blur_in(c8, kk("deb") - 0.3, 14)
 
 # --- S9 : ce que le texte dit (ligne 11)
 t9 = LS[11] - 0.3
@@ -245,8 +243,7 @@ t11 = LS[13] - 0.3
 cam(t11, S11)
 headline(S11, 300, X["h11"], t11 + 0.1, kicker=X["k11"], hl_t=kk("nepas") - 0.3, size=104)
 tag(S11, 70, 860, X["t11a"], kk("jour13") - 0.4, "acc", 56)
-c11 = put(S11, 70, 1100, X["c11"], "card", "width:940px;font-size:52px")
-blur_in(c11, kk("trad") - 0.8, 14)
+stamp(S11, 120, 1100, X["st11"], kk("trad") - 0.3, rot=-3, size=60)
 
 # --- S12 : l'essentiel (lignes 15-16)
 t12 = LS[15] - 0.3
