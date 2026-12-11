@@ -36,7 +36,7 @@ Le document annonce « 90 idées » mais **ne contient que 74 sujets numérotés
 
 ## Stock restant
 
-**65 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20 − n° 24 − n° 26 − n° 43). Alerte à 10 ou moins.
+**64 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20 − n° 24 − n° 26 − n° 43 − n° 45). Alerte à 10 ou moins.
 
 ## Cycle des shorts : 2 sujets du document, puis 1 sujet d'actualité
 
@@ -53,3 +53,4 @@ Règle donnée par l'utilisateur le 27/11/2026, indépendante du cycle des vidé
 | 3 | 7 | Document | n° 26 : « Pierre était marié » (Marc 1.30, 1 Corinthiens 9.5) | brouillons 1080p FR/EN/IT (05/12/2026) |
 | 3 | 8 | Document | n° 43 : Jérémie 29.11 écrit à des exilés (70 ans) — remplace n° 17 (Marie-Madeleine, écarté par l'utilisateur, reste disponible) | brouillons 1080p FR/EN/IT (05/12/2026) |
 | 3 | 9 | **Actualité** (Noël dans 14 jours ; Google Trends FR/US/IT du 11/12/2026 sans sujet biblique, repli recherche web) | proposition : « La Bible ne dit pas que Jésus est né le 25 décembre » (Luc 2.8 ; Matthieu 2) — remplace la proposition Immaculée Conception (fête passée le 08/12) | sujet validé par l'utilisateur ; brouillons 1080p FR/EN/IT envoyés (11/12/2026) |
+| 4 | 10 | Document | n° 45 : « Œil pour œil » servait à limiter la vengeance (Exode 21.22-25, Lévitique 19.18 et 24.19-22, Matthieu 5.38) | scripts FR/EN/IT écrits (11/12/2026), en attente de validation |
