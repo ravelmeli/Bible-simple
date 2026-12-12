@@ -179,7 +179,7 @@ def quote_station(S, n, line, qkey, hl, size_h, qsize, sticker_name=None):
 # --- S1 : accroche
 cam(0, S1)
 headline(S1, 300, X["h1"], 0.0, kicker=X["k1"], hl_t=kk("hook") - 0.3, size=110)
-sticker(S1, "rouleau", 740, 780, 240, 0.0, rot=-3, instant=True)
+sticker(S1, "rouleau", 740, 860, 220, 0.0, rot=-3, instant=True)
 stamp(S1, 120, 1230, X["st1"], early(kk("hook") + 1.2, 1, 3.5), rot=-3, size=54)
 hit(kk("hook"), 0.9)
 
@@ -190,7 +190,7 @@ SUP = [quote_station(S2, 2, 2, "q2", kk("v2") - 0.1, 118, 40, "scribe")]
 t3 = LS[3] - 0.3
 cam(t3, S3)
 headline(S3, 300, X["h3"], t3 + 0.1, kicker=X["k3"], hl_t=kk("trib") - 0.4, size=112)
-sticker(S3, "porte-ville", 760, 560, 200, LS[3] + 0.3, rot=3)
+sticker(S3, "porte-ville", 800, 640, 170, LS[3] + 0.3, rot=3)
 tag(S3, 70, 860, X["t3a"], kk("amende") - 0.2, "", 56)
 tag(S3, 70, 1030, X["t3b"], kk("juges3") - 0.4, "acc", 56)
 
@@ -198,7 +198,7 @@ tag(S3, 70, 1030, X["t3b"], kk("juges3") - 0.4, "acc", 56)
 t4 = LS[4] - 0.3
 cam(t4, S4)
 headline(S4, 300, X["h4"], t4 + 0.1, kicker=X["k4"], hl_t=kk("dom") - 0.4, size=112)
-sticker(S4, "sym-balance", 760, 560, 220, LS[4] + 0.3, rot=-3)
+sticker(S4, "sym-balance", 800, 640, 190, LS[4] + 0.3, rot=-3)
 tag(S4, 70, 860, X["t4a"], kk("peine") - 0.2, "", 54)
 tag(S4, 70, 1030, X["t4b"], kk("prop") - 1.4, "acc", 54)
 
@@ -235,13 +235,13 @@ t11 = LS[11] - 0.3
 cam(t11, S11)
 headline(S11, 300, X["h11"], t11 + 0.1, kicker=X["k11"], hl_t=kk("pas") - 0.3, size=104)
 tag(S11, 70, 860, X["t11a"], kk("coup") - 0.5, "acc", 56)
-stamp(S11, 120, 1100, X["st11"], kk("coup") + 0.3, rot=-3, size=60)
+stamp(S11, 120, 1100, X["st11"], early(kk("coup") + 0.3, 11, 2.2), rot=-3, size=60)
 
 # --- S12 : une limite à la justice (lignes 12-13)
 t12 = LS[12] - 0.3
 cam(t12, S12)
 headline(S12, 300, X["h12"], t12 + 0.1, kicker=X["k12"], hl_t=kk("lim") - 0.4, size=118)
-tag(S12, 70, 860, X["t12a"], kk("inv") - 0.3, "", 56)
+tag(S12, 70, 860, X["t12a"], early(kk("inv") - 0.3, 12, 1.2), "", 56)
 tag(S12, 70, 1030, X["t12b"], kk("lim") - 0.3, "acc", 56)
 
 t_end = kk("abo") - 0.6
