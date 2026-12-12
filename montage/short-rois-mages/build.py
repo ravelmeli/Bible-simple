@@ -163,16 +163,16 @@ ST = [(0, 0), (1, 0), (2, 0), (2, 1), (1, 1), (0, 1), (0, 2), (1, 2), (2, 2), (2
 S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12 = ST
 
 
-def quote_station(S, n, line, qkey, hl, size_h, qsize, sticker_name=None):
+def quote_station(S, n, line, qkey, hl, size_h, qsize, sticker_name=None, t_stop=None, t_start=None):
     t = LS[line] - 0.3
     cam(t, S)
     headline(S, 300, X["h%d" % n], t + 0.1, kicker=X["k%d" % n], hl_t=hl, size=size_h)
     if sticker_name:
         sticker(S, sticker_name, 70, 1120, 150, LS[line] + 0.4, rot=-3)
-    t0 = kk(qkey) - 0.2
-    t1 = LS[line + 1] - 0.3
+    t0 = (kk(qkey) - 0.2) if t_start is None else t_start
+    t1 = (LS[line + 1] - 0.3) if t_stop is None else t_stop
     k = kinetic_quote(S, 60, 720, X["r%d" % n], X["q%d" % n], t0, t1, width=960, size=qsize)
-    fade(k, LS[line + 1] - 0.4)
+    fade(k, t1 - 0.1)
     return (t0 - 0.1, t1 + 0.2)
 
 
@@ -201,15 +201,20 @@ headline(S4, 300, X["h4"], t4 + 0.1, kicker=X["k4"], hl_t=kk("nb4") - 0.3, size=
 tag(S4, 70, 860, X["t4a"], kk("nb4") + 0.1, "acc", 56)
 
 # --- S5 : Matthieu 2.11 (ligne 5)
-SUP.append(quote_station(S5, 5, 5, "q5", kk("v5") - 0.1, 118, 40, "livres"))
+if LANG == "fr":
+    # la voix française ne lit pas le verset 11 : la citation reste affichée pendant les lignes 5 et 6
+    SUP.append(quote_station(S5, 5, 5, "q5", kk("v5") - 0.1, 118, 40, "livres", t_stop=LS[7] - 0.3, t_start=kk("v5") + 0.3))
+else:
+    SUP.append(quote_station(S5, 5, 5, "q5", kk("v5") - 0.1, 118, 40, "livres"))
 
 # --- S6 : trois présents (ligne 6)
-t6 = LS[6] - 0.3
-cam(t6, S6)
-headline(S6, 300, X["h6"], t6 + 0.1, kicker=X["k6"], hl_t=kk("pres6") - 0.3, size=130)
-tag(S6, 70, 860, X["t6a"], kk("pres6") + 0.2, "", 56)
-tag(S6, 70, 1030, X["t6b"], early(kk("pres6") + 0.9, 6, 2.0), "", 56)
-tag(S6, 70, 1200, X["t6c"], kk("pers6") - 0.5, "acc", 56)
+if LANG != "fr":
+    t6 = LS[6] - 0.3
+    cam(t6, S6)
+    headline(S6, 300, X["h6"], t6 + 0.1, kicker=X["k6"], hl_t=kk("pres6") - 0.3, size=130)
+    tag(S6, 70, 860, X["t6a"], kk("pres6") + 0.2, "", 56)
+    tag(S6, 70, 1030, X["t6b"], early(kk("pres6") + 0.9, 6, 2.0), "", 56)
+    tag(S6, 70, 1200, X["t6c"], kk("pers6") - 0.5, "acc", 56)
 
 # --- S7 : la maison, le petit enfant (ligne 7)
 t7 = LS[7] - 0.3
