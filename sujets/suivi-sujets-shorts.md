@@ -36,7 +36,7 @@ Le document annonce « 90 idées » mais **ne contient que 74 sujets numérotés
 
 ## Stock restant
 
-**64 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20 − n° 24 − n° 26 − n° 43 − n° 45). Alerte à 10 ou moins.
+**63 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20 − n° 24 − n° 26 − n° 43 − n° 45 − n° 50). Alerte à 10 ou moins.
 
 ## Cycle des shorts : 2 sujets du document, puis 1 sujet d'actualité
 
@@ -55,4 +55,4 @@ Règle donnée par l'utilisateur le 27/11/2026, indépendante du cycle des vidé
 | 3 | 9 | **Actualité** (Noël dans 14 jours ; Google Trends FR/US/IT du 11/12/2026 sans sujet biblique, repli recherche web) | proposition : « La Bible ne dit pas que Jésus est né le 25 décembre » (Luc 2.8 ; Matthieu 2) — remplace la proposition Immaculée Conception (fête passée le 08/12) | sujet validé par l'utilisateur ; brouillons 1080p FR/EN/IT envoyés (11/12/2026) |
 | 4 | 10 | Document | n° 45 : « Œil pour œil » servait à limiter la vengeance (Exode 21.22-25, Lévitique 19.18 et 24.19-22, Matthieu 5.38) | brouillons 1080p FR/EN/IT envoyés (12/12/2026) |
 | 4 | 11 | **Actualité** (demande de l'utilisateur ; Google Trends FR/US/IT du 12/12/2026 sans sujet biblique, seul « oroscopo » en IT, écarté ; sujet saisonnier : Noël dans 13 jours) | proposition : « Les rois mages : ni trois, ni rois, ni crèche dans Matthieu 2 » | sujet validé par l'utilisateur ; brouillons 1080p FR/EN/IT envoyés (12/12/2026) |
-
+| 5 | 12 | Document | n° 50 : « Le lion couchera avec l'agneau » : le texte parle d'un loup (Ésaïe 11.6-9, 65.25) | scripts FR/EN/IT écrits (12/12/2026), en attente de validation |
