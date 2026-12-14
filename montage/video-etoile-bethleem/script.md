@@ -43,7 +43,7 @@ Et il ne dit pas que les mages ont suivi l'étoile tout le long du chemin. Ils o
 Beaucoup de lecteurs voient aussi un écho à un très ancien texte. Dans le livre des Nombres, chapitre 24, verset 17, le prophète Balaam dit, dans la Louis Segond 1910 : « Je le vois, mais non maintenant, Je le contemple, mais non de près. Un astre sort de Jacob, Un sceptre s'élève d'Israël. »
 Matthieu ne cite pas ce verset. Mais depuis longtemps, des chrétiens y voient un lien : un astre, un sceptre, un roi.
 C'est une lecture de la tradition, pas une affirmation du texte. Elle montre simplement que l'image d'un astre pour un roi n'est pas nouvelle.
-Si cette exploration t'accompagne depuis le début, reste encore un peu : la partie qui suit est celle qui fait le plus débat, et on va la regarder ensemble avec calme.
+Si tu aimes avancer ainsi, texte en main, la suite est celle qui fait le plus débat, et on la regarde ensemble avec calme.
 Passons aux explications proposées. Et d'abord une précaution : aucune n'est prouvée.
 Première hypothèse : une conjonction de planètes. Une conjonction, c'est quand deux planètes semblent se rapprocher dans le ciel, vues depuis la Terre.
 En l'an 7 avant notre ère, Jupiter et Saturne se sont rapprochées trois fois dans la constellation des Poissons. C'est ce qu'on appelle une triple conjonction.
@@ -52,7 +52,7 @@ Mais elle a des limites. Une conjonction est un rapprochement visuel qui dure de
 Autre piste proche : en l'an 6 avant notre ère, certains calculs, dont ceux de l'astronome Gerald Hawkins dans les années 1970, parlent d'un alignement du Soleil, de la Lune, de Jupiter, de Saturne et de l'équinoxe de printemps.
 Même idée : un événement réel du ciel, qui aurait pu intriguer des savants d'Orient. Mais là encore, rien dans le texte ne permet de le confirmer.
 Deuxième hypothèse : une comète. C'est la plus ancienne. Le théologien Origène la propose déjà vers l'an 248.
-La comète de Halley est souvent citée, mais elle passe trop tôt pour correspondre à la naissance de Jésus. Les historiens la datent de l'an 12 avant notre ère.
+La comète de Halley est souvent citée, mais elle passe trop tôt pour correspondre à la naissance de Jésus. Les astronomes la situent en l'an 12 avant notre ère.
 Des astronomes chinois ont noté une comète possible en l'an 5 avant notre ère. Mais rien ne relie ce signe au récit de Matthieu.
 Troisième hypothèse : une nova ou une supernova, c'est-à-dire une étoile qui devient brusquement très lumineuse. C'est ce que propose Johannes Kepler au début du dix-septième siècle.
 Les annales chinoises mentionnent peut-être un tel événement en l'an 4 avant notre ère. Mais aucune source occidentale ne l'a gardé.
@@ -68,12 +68,12 @@ De l'autre côté, Hérode, qui est troublé. Et des spécialistes des Écriture
 Matthieu ne dit pas pourquoi ils n'y vont pas. Mais il montre ce contraste, et il le laisse parler.
 Il y a aussi une idée plus large dans la Bible : le ciel peut parler. Le Psaume 19, verset 2, dit : « Les cieux racontent la gloire de Dieu, Et l'étendue manifeste l'œuvre de ses mains. »
 Le Psaume ne parle pas de Bethléhem. Mais il montre que, pour les auteurs bibliques, le ciel n'est pas muet.
-Attention aussi à ne pas lire dans l'étoile ce qu'elle ne dit pas. Dans la Bible, l'astrologie est rejetée, et ce récit ne la recommande pas.
+Attention aussi à ne pas lire dans l'étoile ce qu'elle ne dit pas. Ce récit ne parle ni d'horoscope ni de prédiction : il raconte un signe, rien de plus.
 Matthieu dit simplement que des mages ont vu un signe, que ce signe les a conduits à un enfant, et que cet enfant est présenté comme le roi attendu.
 Et nous ? Nous ne savons pas quelle étoile ils ont vue. Et peut-être que ce n'est pas la question principale.
-On peut s'arrêter sur ce détail. Les mages ne connaissaient ni le nom de l'enfant, ni le lieu exact. Ils avaient un signe, un point de départ et une question.
-Ils ne repartent pas avec toutes les réponses. Ils avancent avec ce qu'ils ont, ils demandent de l'aide, et ils se laissent corriger : à Jérusalem, ils apprennent que l'enfant doit naître à Bethléhem.
-Cette attitude n'est pas expliquée par Matthieu. Mais elle est là, dans le récit : chercher, demander, continuer.
+On peut s'arrêter sur ce détail. Au départ, les mages n'ont qu'un signe, une question, et rien d'autre que le texte nous dise.
+Ils n'ont pas toutes les réponses. À Jérusalem, ils posent leur question, et c'est là qu'ils apprennent que l'enfant doit naître à Bethléhem.
+Matthieu ne commente pas leur attitude. Mais elle est là, dans le récit : chercher, demander, continuer.
 Ce que le récit met en avant, c'est ce qu'ils font ensuite : ils se mettent en route, ils posent une question, et ils cherchent jusqu'à trouver.
 Alors une question, pour toi, avant de terminer : quand as-tu cherché une réponse sincère, même sans la comprendre entièrement ? Dis-le en commentaire si tu veux.
 Et la fin du récit ? Matthieu 2, verset 12 : « Puis, divinement avertis en songe de ne pas retourner vers Hérode, ils regagnèrent leur pays par un autre chemin. »
