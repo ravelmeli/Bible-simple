@@ -36,7 +36,7 @@ Le document annonce « 90 idées » mais **ne contient que 74 sujets numérotés
 
 ## Stock restant
 
-**63 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20 − n° 24 − n° 26 − n° 43 − n° 45 − n° 50). Alerte à 10 ou moins.
+**62 sujets disponibles** (74 − 2 déjà traités − 1 réservé à la vidéo longue − n° 46 − n° 16 − n° 20 − n° 24 − n° 26 − n° 43 − n° 45 − n° 50 − n° 19). Alerte à 10 ou moins.
 
 ## Cycle des shorts : 2 sujets du document, puis 1 sujet d'actualité
 
@@ -56,3 +56,4 @@ Règle donnée par l'utilisateur le 27/11/2026, indépendante du cycle des vidé
 | 4 | 10 | Document | n° 45 : « Œil pour œil » servait à limiter la vengeance (Exode 21.22-25, Lévitique 19.18 et 24.19-22, Matthieu 5.38) | brouillons 1080p FR/EN/IT envoyés (12/12/2026) |
 | 4 | 11 | **Actualité** (demande de l'utilisateur ; Google Trends FR/US/IT du 12/12/2026 sans sujet biblique, seul « oroscopo » en IT, écarté ; sujet saisonnier : Noël dans 13 jours) | proposition : « Les rois mages : ni trois, ni rois, ni crèche dans Matthieu 2 » | sujet validé par l'utilisateur ; brouillons 1080p FR/EN/IT envoyés (12/12/2026) |
 | 5 | 12 | Document | n° 50 : « Le lion couchera avec l'agneau » : le texte parle d'un loup (Ésaïe 11.6-9, 65.25) | scripts validés, voix reçues 13/12, brouillons 1080p envoyés (13/12/2026) |
+| 5 | 13 | Document | n° 19 : Le mot « Bible » n'apparaît nulle part dans la Bible (2 Timothée 3.16 et 4.13, Daniel 9.2 ; recherche faite sur LSG, WEB et Riveduta : 0 occurrence) | scripts FR/EN/IT écrits (14/12/2026), en attente de validation |
